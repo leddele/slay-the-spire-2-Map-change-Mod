@@ -1,0 +1,10 @@
+{
+  "id": "MyMapMod",
+  "name": "My Map Mod",
+  "author": "leddele",
+  "version": "1.0.0",
+  "entry_point": "MyMapMod.MainFile",
+  "dll_name": "MyMapMod.dll",
+  "pck_name": "MyMapMod",
+  "dependencies": ["BaseLib"]
+}
